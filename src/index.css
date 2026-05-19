@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    @apply font-sans;
+  }
+}
+
+@layer components {
+  .gmail-card {
+    @apply bg-white dark:bg-[#1e1f20] rounded-[2rem] border border-[#f1f3f4] dark:border-[#3c4043] shadow-[0_1px_3px_rgba(0,0,0,0.05)] overflow-hidden transition-all duration-300;
+  }
+
+  .sidebar-item {
+    @apply flex items-center gap-4 px-4 py-2 mx-2 rounded-full text-sm text-[#444746] dark:text-[#c4c7c5] transition-all duration-200;
+  }
+
+  .sidebar-item-active {
+    @apply bg-[#d3e3fd] text-[#041e49] font-bold dark:bg-[#004a77] dark:text-[#e3e3e3];
+  }
+
+  .email-row {
+    @apply flex items-center h-[44px] px-4 cursor-pointer border-b border-[#f1f3f4] dark:border-[#3c4043] text-sm transition-all hover:shadow-[0_1px_2px_0_rgba(60,64,67,.3),0_1px_3px_1px_rgba(60,64,67,.15)] dark:hover:shadow-[0_1px_2px_0_rgba(0,0,0,0.5)];
+  }
+
+  .gmail-tab {
+    @apply flex-1 flex items-center justify-center h-[56px] gap-3 text-sm font-medium border-b-4 border-transparent cursor-pointer transition-all text-[#444746] dark:text-[#c4c7c5] hover:bg-slate-50 dark:hover:bg-slate-800/30;
+  }
+
+  .gmail-tab-active {
+    @apply text-[#0b57d0] border-b-[#0b57d0] dark:text-[#8ab4f8] dark:border-b-[#8ab4f8];
+  }
+
+  .ai-sidebar {
+    @apply bg-[#f6f8fc] dark:bg-[#131314] border-l border-[#e1e3e1] dark:border-[#3c4043];
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "RSuite",
+  "description": "The ultimate productivity suite: RMail, RDoc, RGrid, RPresent, RCloud and RNotes - all powered by Roify AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "entities": {
+    "Document": {
+      "title": "Document",
+      "description": "A text document for RDoc",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "authorId": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "authorId", "createdAt", "updatedAt"]
+    },
+    "Spreadsheet": {
+      "title": "Spreadsheet",
+      "description": "Grid data for RGrid",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "data": { "type": "object" },
+        "authorId": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "authorId", "createdAt", "updatedAt"]
+    },
+    "Presentation": {
+      "title": "Presentation",
+      "description": "Slides for RPresent",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "slides": { "type": "array" },
+        "authorId": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "authorId", "createdAt", "updatedAt"]
+    },
+    "Note": {
+      "title": "Note",
+      "description": "A quick note for RNotes",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "color": { "type": "string" },
+        "authorId": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "color", "authorId", "createdAt", "updatedAt"]
+    },
+    "CloudFile": {
+      "title": "CloudFile",
+      "description": "A file record for RCloud",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "type": { "type": "string" },
+        "size": { "type": "string" },
+        "url": { "type": "string" },
+        "authorId": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "type", "authorId", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "documents": {
+      "schema": "Document",
+      "description": "Text documents"
+    },
+    "spreadsheets": {
+      "schema": "Spreadsheet",
+      "description": "Grid spreadsheets"
+    },
+    "presentations": {
+      "schema": "Presentation",
+      "description": "Presentations"
+    },
+    "notes": {
+      "schema": "Note",
+      "description": "Quick notes"
+    },
+    "cloud_files": {
+      "schema": "CloudFile",
+      "description": "Cloud files"
+    }
+  }
+}
